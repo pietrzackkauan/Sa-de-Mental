@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúde Mental para Adolescentes - Paraná Faz Ciência</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">Saúde Mental Adolescente</h1>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#problemas">Problemas</a></li>
+                    <li><a href="#manifestacao">Onde Aparecem</a></li>
+                    <li><a href="#faixas">Faixas Etárias</a></li>
+                    <li><a href="#cuidado">Estratégias</a></li>
+                    <li><a href="#jogo">Jogo</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Inicial -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Bem-estar Mental para Adolescentes</h2>
+                <p>Um projeto do Colégio Estadual Rocha Pombo - Capanema/PR</p>
+                <p>Descubra informações importantes sobre saúde mental e pratique o autocuidado através do nosso jogo interativo.</p>
+                <button class="cta-button" onclick="scrollToSection('problemas')">Começar Jornada</button>
+            </div>
+            <div class="hero-image">
+                <img src="images/saude_mental_introducao.png" alt="Introdução à Saúde Mental">
+            </div>
+        </section>
+
+        <!-- Seção Problemas Psicológicos -->
+        <section id="problemas" class="content-section">
+            <div class="container">
+                <h2>Problemas Psicológicos Mais Comuns</h2>
+                <div class="content-grid">
+                    <div class="content-text">
+                        <div class="problem-card">
+                            <h3>🧠 Transtornos de Ansiedade</h3>
+                            <p>Os mais comuns em adolescentes, incluindo ansiedade generalizada e fobias específicas.</p>
+                        </div>
+                        <div class="problem-card">
+                            <h3>😔 Depressão</h3>
+                            <p>Depressão maior e distimia podem afetar significativamente o bem-estar dos jovens.</p>
+                        </div>
+                        <div class="problem-card">
+                            <h3>🍽️ Transtornos Alimentares</h3>
+                            <p>Anorexia, bulimia e compulsão alimentar são preocupações crescentes.</p>
+                        </div>
+                        <div class="problem-card">
+                            <h3>⚡ TDAH</h3>
+                            <p>Transtorno do Déficit de Atenção com Hiperatividade afeta a concentração e aprendizado.</p>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <img src="images/problemas_psicologicos.png" alt="Problemas Psicológicos Comuns">
+                    </div>
+                </div>
+                <div class="interactive-tip">
+                    <button class="tip-button" onclick="showTip('problemas')">💡 Dica Importante</button>
+                    <div id="tip-problemas" class="tip-content hidden">
+                        <p>Lembre-se: ter problemas de saúde mental não é culpa sua. É importante buscar ajuda quando necessário!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Manifestação -->
+        <section id="manifestacao" class="content-section alt-bg">
+            <div class="container">
+                <h2>Onde os Problemas se Manifestam</h2>
+                <div class="content-grid reverse">
+                    <div class="content-image">
+                        <img src="images/manifestacao_problemas.png" alt="Ambientes de Manifestação">
+                    </div>
+                    <div class="content-text">
+                        <div class="manifestation-area">
+                            <h3>🏫 Educação/Escola</h3>
+                            <ul>
+                                <li>Dificuldade de concentração</li>
+                                <li>Queda no rendimento escolar</li>
+                                <li>Problemas de relacionamento com colegas</li>
+                                <li>Bullying</li>
+                            </ul>
+                        </div>
+                        <div class="manifestation-area">
+                            <h3>👥 Vida Social</h3>
+                            <ul>
+                                <li>Isolamento social</li>
+                                <li>Dificuldade em fazer amizades</li>
+                                <li>Conflitos familiares</li>
+                                <li>Exclusão de grupos</li>
+                            </ul>
+                        </div>
+                        <div class="manifestation-area">
+                            <h3>💼 Trabalho/Estudo</h3>
+                            <ul>
+                                <li>Estresse por pressão acadêmica</li>
+                                <li>Ansiedade de desempenho</li>
+                                <li>Procrastinação</li>
+                                <li>Esgotamento mental</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Faixas Etárias -->
+        <section id="faixas" class="content-section">
+            <div class="container">
+                <h2>Faixas Etárias Mais Afetadas</h2>
+                <div class="content-grid">
+                    <div class="content-text">
+                        <div class="age-stats">
+                            <div class="stat-card">
+                                <h3>14 anos</h3>
+                                <p>Idade em que 50% das condições de saúde mental começam a se manifestar</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>10-19 anos</h3>
+                                <p>Faixa etária responsável por 16% da carga global de doenças mentais</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Adolescência</h3>
+                                <p>Período crítico para o desenvolvimento da saúde mental</p>
+                            </div>
+                        </div>
+                        <div class="important-note">
+                            <p><strong>Importante:</strong> A adolescência é um período de grandes mudanças físicas, emocionais e sociais, tornando os jovens mais vulneráveis a problemas de saúde mental.</p>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <img src="images/faixas_etarias.png" alt="Faixas Etárias Afetadas">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Estratégias de Cuidado -->
+        <section id="cuidado" class="content-section alt-bg">
+            <div class="container">
+                <h2>Estratégias Iniciais de Cuidado</h2>
+                <div class="content-grid reverse">
+                    <div class="content-image">
+                        <img src="images/estrategias_cuidado.png" alt="Estratégias de Autocuidado">
+                    </div>
+                    <div class="content-text">
+                        <div class="strategies-grid">
+                            <div class="strategy-card">
+                                <h4>🫁 Exercícios de Respiração</h4>
+                                <p>Técnicas simples para reduzir ansiedade e estresse</p>
+                                <button class="practice-btn" onclick="startBreathingExercise()">Praticar Agora</button>
+                            </div>
+                            <div class="strategy-card">
+                                <h4>📝 Journaling</h4>
+                                <p>Escrever sobre sentimentos e experiências diárias</p>
+                            </div>
+                            <div class="strategy-card">
+                                <h4>🏃‍♀️ Atividade Física</h4>
+                                <p>Exercícios regulares melhoram o humor e reduzem o estresse</p>
+                            </div>
+                            <div class="strategy-card">
+                                <h4>📅 Organização de Rotina</h4>
+                                <p>Estabelecer horários para estudo, lazer e descanso</p>
+                            </div>
+                            <div class="strategy-card">
+                                <h4>🤝 Apoio Escolar e Familiar</h4>
+                                <p>Buscar ajuda de professores, familiares e amigos</p>
+                            </div>
+                            <div class="strategy-card">
+                                <h4>💚 Hobbies e Interesses</h4>
+                                <p>Dedicar tempo a atividades prazerosas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção do Jogo -->
+        <section id="jogo" class="game-section">
+            <div class="container">
+                <h2>Jogo de Autocuidado</h2>
+                <p>Pratique estratégias de bem-estar mental através do nosso jogo interativo!</p>
+                
+                <div class="game-container">
+                    <div class="avatar-section">
+                        <h3>Seu Avatar</h3>
+                        <div class="avatar-display">
+                            <img id="avatar-image" src="images/avatar_padrao.png" alt="Seu Avatar">
+                            <div class="avatar-mood">
+                                <span id="mood-indicator">😊</span>
+                                <p id="mood-text">Neutro</p>
+                            </div>
+                        </div>
+                        <div class="avatar-stats">
+                            <div class="stat">
+                                <span class="stat-label">Bem-estar:</span>
+                                <div class="progress-bar">
+                                    <div id="wellbeing-progress" class="progress-fill"></div>
+                                </div>
+                                <span id="wellbeing-value">50</span>%
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Moedas:</span>
+                                <span id="coins-count">0</span> 🪙
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tasks-section">
+                        <h3>Tarefas de Autocuidado</h3>
+                        <div id="tasks-list" class="tasks-list">
+                            <!-- Tarefas serão geradas dinamicamente -->
+                        </div>
+                    </div>
+
+                    <div class="shop-section">
+                        <h3>Loja de Personalização</h3>
+                        <div class="shop-items">
+                            <div class="shop-item" data-item="happy" data-cost="10">
+                                <span>😄 Humor Feliz</span>
+                                <button class="buy-btn">Comprar (10 🪙)</button>
+                            </div>
+                            <div class="shop-item" data-item="energetic" data-cost="15">
+                                <span>⚡ Energia Extra</span>
+                                <button class="buy-btn">Comprar (15 🪙)</button>
+                            </div>
+                            <div class="shop-item" data-item="calm" data-cost="12">
+                                <span>🧘‍♀️ Tranquilidade</span>
+                                <button class="buy-btn">Comprar (12 🪙)</button>
+                            </div>
+                            <div class="shop-item" data-item="confident" data-cost="20">
+                                <span>💪 Confiança</span>
+                                <button class="buy-btn">Comprar (20 🪙)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal para exercício de respiração -->
+    <div id="breathing-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Exercício de Respiração</h3>
+            <div class="breathing-circle">
+                <div id="breathing-guide" class="breathing-guide">
+                    <span id="breathing-text">Inspire</span>
+                </div>
+            </div>
+            <p id="breathing-instruction">Siga o círculo: inspire quando ele cresce, expire quando ele diminui</p>
+            <button id="start-breathing" class="practice-btn">Começar</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Colégio Estadual Rocha Pombo - Capanema/PR</p>
+            <p>Projeto "Paraná Faz Ciência" - Saúde Mental para Adolescentes</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
